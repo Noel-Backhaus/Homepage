@@ -138,6 +138,9 @@ p.MsoNormal[style] {
   display: block;
   margin: auto;
 }
+#chronolysator {
+  margin: 50px 0px;
+}
 
 .description {
   padding: 10px;
@@ -213,5 +216,9 @@ p.MsoNormal[style] {
     -ms-hyphens: auto !important;
     -moz-hyphens: auto !important;
     word-break: break-word !important;
-  }  
+  }
+
+  #chronolysator {
+    margin-top: 20px;
+  }
 }
