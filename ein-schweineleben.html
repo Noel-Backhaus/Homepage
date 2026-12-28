@@ -1,54 +1,228 @@
-<html>    
-<head>
-    <meta charset="UTF-8"> 
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Ein Schweineleben</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="navbar">
-        <nav>
-            <table>
-                <tr>
-                    <td><a class="subnav" href="index.html">Home</a></td>
-                    <td>
-                        <div class="dropdown">
-                            <a class="subnav" href="">Stories</a>
-                            <div class="subnav-content">
-                                <a href="ein-schweineleben.html">Ein Schweineleben</a>
-                                <a href="balanceakt.html">Balanceakt</a>
-                                <a href="der-chronolysator.html">Der Chronolysator</a>
-                            </div>
-                        </div>
-                    </td>
-                    <td>
-                        <div class="dropdown">
-                            <a class="subnav" href="gfs.html">GFS</a>
-                            <div class="subnav-content">
-                                <a href="optische-taeuschungen.html">Optische Täuschungen</a>
-                                <a href="hangman.html">Hangman</a>
-                                <a href="musik.html">Traditionelle Musik in Uganda</a>
-                                <a href="selbstwirksamkeit.html">Selbstwirksamkeit</a>
-                            </div>
-                        </div>
-                    </td>
-                    <!--
-                    <td><a class="subnav" href="">About</a></td>
-                    <td><a class="subnav" href="">Contact</a></td>
-                    -->
-                </tr>
-            </table>
-        </nav>
-    </div> 
-    <h1>Ein Schweineleben</h1>
-    <img src="schweinegeschichte_cover.png" alt="Cover" id="schweinegeschichte_cover">
-    <p class="description">Zu erwerben unter: </p> 
-    <a href="https://shop.tredition.com/booktitle/Ein_Schweineleben/W-570-275-195">tredition - Shop</a>
-    <a href="https://www.thalia.de/shop/home/artikeldetails/A1081259450">Thalia (E-Book)</a>
-    <a href="https://www.amazon.de/Ein-Schweineleben-liebevoll-humorvolle-Geschichte-Freundschaft/dp/3384828135/ref=sr_1_1?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-1">Amazon</a>
-    <p>Im Buchhandel</p>
-    <br>
-    <footer class="copyright">© 2026 Noel Backhaus - Alle Rechte vorbehalten</footer>
-</body>
-</html>
+/* Alle Subpages */
+* {
+  box-sizing: border-box;
+}
 
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  }
+
+.navbar {
+  background-color: #fff;
+  color: #111;
+  display: flex;
+  justify-content: center;
+  padding: 30px 0px;
+  height: 20px;
+  width: 100%;
+  margin: 0px;
+  align-items: center;
+  border-bottom: #888 hidden 1px;
+  box-shadow: 0px 0px 5px 0px #888;
+}
+
+.navbar a {
+  color: #111;
+  text-decoration: none;
+  padding: 10px;
+}
+
+.subnav:hover {
+  border-bottom: 2px solid #111;
+}
+
+.subnav-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 160px;
+  box-shadow: 0px 2px 8px 0px rgba(0,0,0,0.2);
+  margin: 20px 0px;
+  z-index: 1;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+  padding: 20px 0px;
+}
+
+.dropdown:hover .subnav-content {
+  display: block;
+}
+
+.subnav-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.subnav-content a:hover {
+  background-color: #ddd;
+}
+
+h1 {
+  text-align: center;
+  margin: 50px 0px;
+}
+
+h2 {
+  text-align: center;
+  margin: 0px;
+}
+
+p {
+  text-align: justify;
+  margin: auto;
+  padding: 0;
+  max-width: 600px;
+  line-height: 1.6; 
+}
+
+a {
+  text-align: justify;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: auto;
+  margin-bottom: 20px;
+  padding: 10px 0px;
+}
+
+/* Balanceakt */
+.container {
+  width: 90%;
+  max-width: 700px;
+  max-height: 60vh;
+  margin: 40px auto;
+  padding: 30px 10px;
+  overflow-y: auto;
+  background: #fff;
+  border: #888 solid 3px;
+  box-shadow: #888 0px 0px 5px;
+}
+
+/* Überschreibt ALLE Inline-Styles für Word-Export-Absätze */
+.container .MsoNormal,
+.WordSection1 .MsoNormal,
+div.WordSection1 p.MsoNormal,
+p.MsoNormal[style] {
+  margin: 5px auto !important;
+  padding: 0px !important;
+  max-width: 600px !important;
+  text-align: justify !important;
+  text-indent: 1em !important;
+  line-height: 1.6 !important;
+  font-size: 1.1em !important;
+  font-family: Cambria, serif !important;
+  hyphens: auto !important;
+}
+
+/* Bilder */
+img {
+  display: block;
+}
+#schweinegeschichte_cover {
+  height: 500px;
+  width: 350px;
+  margin: auto;
+}
+#chronolysator {
+  height: 170px;
+  width: 420px;
+  margin: 50px auto 10px;
+}
+
+.description {
+  padding: 10px;
+}
+
+/* GFS-Subpages */
+.text {
+  margin: 0px auto 50px auto;
+}
+
+/* Handy */
+@media (max-width: 600px) {
+  /* Alle Subpages */
+  .navbar {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  h1 {
+    font-size: 1.3em;
+    margin-top: 20px;
+  }
+
+  h2 {
+    font-size: 1em;
+  }
+  
+  p {
+    max-width: 80%;
+  }
+
+  /* Silbentrennung für Fließtext */
+  p, span, div {
+    hyphens: auto;
+  }
+  
+  .copyright {
+    font-size: 0.8em;
+    padding: 5px 0px;
+  }
+
+  /* Balanceakt */
+  .container {
+    width: 90%;
+    max-width: 100%;
+    padding: 10px 20px;
+    margin: 10px auto;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .container .MsoNormal,
+  .WordSection1 .MsoNormal,
+  div.WordSection1 p.MsoNormal,
+  p.MsoNormal[style] {
+  margin: 10px 0px !important;
+  padding: 0px !important;
+  text-indent: 1em !important;
+  font-size: 1em !important;
+  line-height: 1.5 !important;
+  }
+
+  .container,
+  .container p,
+  .container span,
+  .container div,
+  .container .MsoNormal,
+  .WordSection1 .MsoNormal,
+  div.WordSection1 p.MsoNormal,
+  p.MsoNormal[style] {
+    hyphens: auto !important;
+    -webkit-hyphens: auto !important;
+    -ms-hyphens: auto !important;
+    -moz-hyphens: auto !important;
+    word-break: break-word !important;
+  }
+
+  #chronolysator {
+    margin-top: 20px;
+  }
+}
