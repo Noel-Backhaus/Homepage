@@ -131,8 +131,8 @@ p.MsoNormal[style] {
   hyphens: auto !important;
 }
 
-/* Schweinegeschichte */
-img {
+/* Bilder */
+#schweinegeschichte_cover {
   height: 500px;
   width: 350px;
   display: block;
