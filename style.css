@@ -144,6 +144,8 @@ img {
   height: 170px;
   width: 420px;
   margin: 50px auto 10px;
+  border-radius: 20px;
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.2), 0 2px 15px 0 rgba(0, 0, 0, 0.19);
 }
 
 .description {
